@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Holy Rock School | Virtual Physics Exhibition</title>
+<style>
+:root{--navy:#10213d;--blue:#2459a6;--cyan:#50c9df;--paper:#f4f7fb;--ink:#17243a;--muted:#5b6b82;--gold:#ffc857}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--paper);color:var(--ink);line-height:1.55}
+header{background:linear-gradient(125deg,#0b1830,#164b83 65%,#167e9b);color:white;padding:28px 18px 34px;text-align:center}
+.crest{font-size:13px;letter-spacing:2px;font-weight:bold;color:#bdeefa}.eyebrow{margin:18px 0 5px;color:#bdeefa;font-weight:bold;letter-spacing:2px;font-size:12px}
+h1{font-size:clamp(30px,6vw,54px);line-height:1.05;margin:8px auto;max-width:850px}
+header p{max-width:720px;margin:12px auto;color:#e2efff}.year{display:inline-block;margin-top:12px;padding:6px 14px;border:1px solid #8edff0;border-radius:30px;font-weight:bold}
+nav{position:sticky;top:0;z-index:5;background:#fff;box-shadow:0 3px 12px #10213d18;display:flex;gap:8px;overflow:auto;padding:10px 12px;white-space:nowrap}
+nav a{color:#193b68;text-decoration:none;font-size:13px;font-weight:bold;padding:8px 12px;border-radius:20px}nav a:hover{background:#e5f3fa}
+main{max-width:1100px;margin:auto;padding:22px 16px}.intro{background:white;border-radius:18px;padding:22px;box-shadow:0 8px 25px #10213d0d;margin-bottom:20px}
+h2{color:#174477;margin:0 0 10px}h3{margin:8px 0;color:#174477}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:white;border-radius:16px;padding:18px;box-shadow:0 6px 22px #10213d0c;border:1px solid #e5ebf3}.tag{font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#147b98;font-weight:bold}
+.card p{color:var(--muted);margin:8px 0}.card a,.btn{display:inline-block;background:var(--blue);color:white;text-decoration:none;border:0;border-radius:9px;padding:9px 13px;font-weight:bold;cursor:pointer;font-size:13px}
+.project{scroll-margin-top:70px;margin:20px 0;background:white;padding:20px;border-radius:16px;box-shadow:0 6px 22px #10213d0c}
+.project h2{border-bottom:2px solid #e7f1f7;padding-bottom:8px}.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.panel{background:#f3f8fc;border-radius:12px;padding:14px}.sim{background:#10213d;color:white;border-radius:14px;padding:15px;margin-top:14px}
+.sim label{display:block;font-size:13px;margin:10px 0 3px}.sim input{width:100%;accent-color:var(--gold)}.sim output{color:#9beafa;font-weight:bold}.sim button{margin-top:10px;background:var(--gold);color:#16243a;border:0;border-radius:8px;padding:8px 12px;font-weight:bold}
+canvas{display:block;width:100%;max-width:560px;height:190px;background:#eaf4fb;border-radius:10px;margin:10px auto}
+footer{text-align:center;background:#0b1830;color:#d7e9fb;padding:24px 16px;margin-top:30px;font-size:13px}
+.small{font-size:13px;color:var(--muted)}.pill{display:inline-block;background:#e8f5fa;color:#14617b;padding:4px 9px;border-radius:20px;font-size:12px;font-weight:bold}
+</style>
+</head>
+<body>
+<header>
+<div class="crest">HOLY ROCK SCHOOL · BURDWAN</div>
+<div class="eyebrow">EXPLORE • EXPERIMENT • EXPLAIN</div>
+<h1>Virtual Physics Exhibition</h1>
+<p>Discover the science behind everyday phenomena through models, demonstrations and interactive explorations.</p>
+<div class="year">PHYSICS EXHIBITION 2026</div>
+</header>
+<nav aria-label="Main navigation">
+<a href="#home">Home</a><a href="#projects">Projects</a><a href="#projectile">Projectile</a><a href="#vectors">Vectors</a><a href="#energy">Roller Coaster</a><a href="#periscope">Periscope</a><a href="#hydro">Hydropower</a><a href="#shm">SHM</a><a href="#wind">Wind Energy</a>
+</nav>
+<main>
+<section id="home" class="intro">
+<span class="pill">WELCOME TO OUR DIGITAL LAB</span>
+<h2>Physics is all around us.</h2>
+<p>Physics helps us understand motion, forces, light, energy and the technology that shapes our world. Select a project to learn its principle, understand how the model works, explore a simple simulator and discover where the concept is used in real life.</p>
+<p class="small"><b>Learning note:</b> Simulations are simplified learning models. Actual devices may behave differently because of friction, air resistance, electrical losses and other factors.</p>
+</section>
+<section id="projects">
+<h2>Explore the projects</h2>
+<div class="grid">
+<div class="card"><span class="tag">Mechanics</span><h3>Projectile Motion</h3><p>Explore how horizontal and vertical motion combine to form a curved path.</p><a href="#projectile">Explore project →</a></div>
+<div class="card"><span class="tag">Mechanics</span><h3>Vector Addition</h3><p>See how two directed quantities combine to produce a resultant.</p><a href="#vectors">Explore project →</a></div>
+<div class="card"><span class="tag">Energy</span><h3>Roller Coaster</h3><p>Investigate the exchange between gravitational potential and kinetic energy.</p><a href="#energy">Explore project →</a></div>
+<div class="card"><span class="tag">Optics</span><h3>Periscope</h3><p>Learn how reflection lets us see over or around an obstacle.</p><a href="#periscope">Explore project →</a></div>
+<div class="card"><span class="tag">Electricity</span><h3>Hydroelectric Generation</h3><p>Follow the energy conversion from moving water to electrical energy.</p><a href="#hydro">Explore project →</a></div>
+<div class="card"><span class="tag">Oscillations</span><h3>Simple Harmonic Motion</h3><p>Explore periodic motion and the restoring force.</p><a href="#shm">Explore project →</a></div>
+<div class="card"><span class="tag">Renewable energy</span><h3>Wind Turbine</h3><p>Discover how wind transfers energy to rotating blades and a generator.</p><a href="#wind">Explore project →</a></div>
+</div>
+</section>
+
+<section class="project" id="projectile">
+<h2>01 · Projectile Motion</h2><div class="cols"><div><h3>Scientific principle</h3><p>A projectile is an object that moves through the air under the influence of gravity (ignoring air resistance). Its horizontal velocity is approximately constant, while its vertical velocity changes due to gravity.</p><h3>How the model works</h3><p>A ball launched at an angle follows a curved, approximately parabolic path. The horizontal and vertical motions occur simultaneously and can be studied independently.</p><h3>Real-life applications</h3><p>Sports such as basketball and football, water fountains, and estimating the path of objects in engineering and animation.</p></div><div class="panel"><b>Key ideas</b><ul><li>Horizontal motion: nearly uniform.</li><li>Vertical acceleration: about 9.8 m/s² downward.</li><li>Launch angle affects height and range.</li></ul><p class="small">Try changing the launch angle and speed in the simulator.</p></div></div>
+<div class="sim"><b>Projectile simulator</b><label>Launch speed: <output id="psv">20</output> m/s</label><input id="ps" type="range" min="5" max="35" value="20"><label>Launch angle: <output id="pav">45</output>°</label><input id="pa" type="range" min="10" max="80" value="45"><canvas id="pc" width="560" height="190"></canvas><div id="presult"></div></div>
+</section>
+
+<section class="project" id="vectors">
+<h2>02 · Vector Addition Machine</h2><div class="cols"><div><h3>Scientific principle</h3><p>A vector has both magnitude and direction. The resultant of two vectors is their vector sum. It can be found using the triangle method, parallelogram method or by adding components.</p><h3>How the model works</h3><p>Two arrows represent vectors. Placing the tail of the second vector at the head of the first gives the triangle construction; the arrow from the first tail to the final head is the resultant.</p><h3>Real-life applications</h3><p>Navigation, finding the net force on an object, wind and aircraft motion, and combining velocity or displacement.</p></div><div class="panel"><b>Key ideas</b><ul><li>Direction matters.</li><li>Perpendicular vectors combine by Pythagoras' theorem.</li><li>Opposite vectors can reduce the resultant.</li></ul></div></div>
+<div class="sim"><b>Vector addition simulator</b><label>Vector A: <output id="vav">5</output> units east</label><input id="va" type="range" min="0" max="10" value="5"><label>Vector B: <output id="vbv">4</output> units north</label><input id="vb" type="range" min="0" max="10" value="4"><canvas id="vc" width="560" height="190"></canvas><div id="vresult"></div></div>
+</section>
+
+<section class="project" id="energy">
+<h2>03 · Roller Coaster and Conservation of Energy</h2><div class="cols"><div><h3>Scientific principle</h3><p>Energy can change form without being created or destroyed. As a coaster descends, gravitational potential energy decreases and kinetic energy increases. In an ideal frictionless system, total mechanical energy remains constant.</p><h3>How the model works</h3><p>The car starts high on a track. As it moves down, it speeds up; as it climbs, it slows. Real tracks lose some mechanical energy through friction and sound.</p><h3>Real-life applications</h3><p>Amusement rides, energy-efficient transport design, braking systems and understanding motion on hills.</p></div><div class="panel"><b>Key ideas</b><ul><li>Potential energy: mgh.</li><li>Kinetic energy: ½mv².</li><li>Friction transfers some mechanical energy into thermal energy.</li></ul></div></div>
+<div class="sim"><b>Energy simulator</b><label>Height: <output id="ehv">20</output> m</label><input id="eh" type="range" min="1" max="30" value="20"><label>Mass: <output id="emv">50</output> kg</label><input id="em" type="range" min="10" max="100" value="50"><div id="eresult"></div><div class="small" style="color:#c8d8ec">Ideal model, taking the bottom of the track as zero potential energy.</div></div>
+</section>
+
+<section class="project" id="periscope">
+<h2>04 · Periscope</h2><div class="cols"><div><h3>Scientific principle</h3><p>A simple periscope uses the law of reflection: the angle of incidence equals the angle of reflection. Two plane mirrors (or prisms) are placed parallel to each other, commonly at 45° to the tube.</p><h3>How the model works</h3><p>Light from an object reflects from the upper mirror down the tube, then reflects from the lower mirror into the observer's eye. The two reflections redirect the light.</p><h3>Real-life applications</h3><p>Submarines, observation devices, and situations where a direct line of sight is blocked.</p></div><div class="panel"><b>Key ideas</b><ul><li>Two reflections redirect light.</li><li>Plane mirrors form virtual images.</li><li>Mirror alignment is important for a clear view.</li></ul></div></div>
+</section>
+
+<section class="project" id="hydro">
+<h2>05 · Hydroelectric Power Generation</h2><div class="cols"><div><h3>Scientific principle</h3><p>Stored gravitational potential energy of water is converted into kinetic energy as it flows down. The moving water turns a turbine, which drives a generator that converts mechanical energy into electrical energy by electromagnetic induction.</p><h3>How the model works</h3><p>Water flow turns turbine blades. The rotating shaft drives a small generator; the generated electricity can light a suitable low-voltage lamp in a demonstration model.</p><h3>Real-life applications</h3><p>Hydroelectric stations supply electricity, support grid balancing and can provide renewable energy where suitable water resources exist.</p></div><div class="panel"><b>Energy pathway</b><p>Water stored at height → flowing water → rotating turbine → generator → electrical energy.</p><p class="small">Actual output depends on water flow, height difference and system efficiency.</p></div></div>
+<div class="sim"><b>Hydropower estimate</b><label>Water flow: <output id="hqv">10</output> L/s</label><input id="hq" type="range" min="1" max="30" value="10"><label>Height difference: <output id="hhv">10</output> m</label><input id="hh" type="range" min="1" max="50" value="10"><div id="hresult"></div><p class="small" style="color:#c8d8ec">Estimate uses P = ρgQH and assumes ρ = 1000 kg/m³. It is theoretical hydraulic power before losses.</p></div>
+</section>
+
+<section class="project" id="shm">
+<h2>06 · Simple Harmonic Motion (SHM)</h2><div class="cols"><div><h3>Scientific principle</h3><p>Simple harmonic motion is periodic motion in which acceleration is proportional to displacement from the equilibrium position and directed towards it. A spring-mass system is a common example when the spring follows Hooke's law.</p><h3>How the model works</h3><p>When displaced and released, the mass moves back and forth around its equilibrium position. In an ideal system, the motion repeats regularly.</p><h3>Real-life applications</h3><p>Timing devices, vibration analysis, musical instruments and modelling oscillations in engineering.</p></div><div class="panel"><b>Key ideas</b><ul><li>Amplitude: maximum displacement.</li><li>Time period: time for one complete cycle.</li><li>Frequency: cycles per second.</li></ul></div></div>
+<div class="sim"><b>Oscillation simulator</b><label>Frequency: <output id="sfv">1.0</output> Hz</label><input id="sf" type="range" min="2" max="30" value="10"><canvas id="sc" width="560" height="190"></canvas><div id="sresult"></div></div>
+</section>
+
+<section class="project" id="wind">
+<h2>07 · Wind Turbine</h2><div class="cols"><div><h3>Scientific principle</h3><p>Wind possesses kinetic energy. The blades are shaped so that moving air produces lift and turns the rotor. A generator then converts the rotor's mechanical energy into electrical energy.</p><h3>How the model works</h3><p>Wind turns the blades connected to a shaft. The shaft rotates a generator. In a school model, a small motor used as a generator may light an LED when turned, with suitable connections and components.</p><h3>Real-life applications</h3><p>Wind farms generate electricity; small turbines can power remote monitoring equipment and other low-power systems.</p></div><div class="panel"><b>Key ideas</b><ul><li>Wind speed strongly affects available power.</li><li>Blade shape and pitch affect performance.</li><li>Wind is renewable but variable.</li></ul></div></div>
+<div class="sim"><b>Wind power concept simulator</b><label>Wind speed: <output id="wsV">8</output> m/s</label><input id="ws" type="range" min="1" max="20" value="8"><div id="wresult"></div><p class="small" style="color:#c8d8ec">Illustrative relative power follows the cubic relationship P ∝ v³; this is not a real turbine output prediction.</p></div>
+</section>
+</main>
+<footer><b>HOLY ROCK SCHOOL · BURDWAN</b><br>Virtual Physics Exhibition 2026<br>Learn the principle. Understand the model. Connect science to life.</footer>
+<script>
+const $=id=>document.getElementById(id);
+function drawProjectile(){let v=+$('ps').value,a=+$('pa').value*Math.PI/180,g=9.8; $('psv').textContent=v;$('pav').textContent=$('pa').value;let t=2*v*Math.sin(a)/g,R=v*v*Math.sin(2*a)/g,H=(v*Math.sin(a))**2/(2*g);let c=$('pc'),x=c.getContext('2d');x.clearRect(0,0,560,190);x.strokeStyle='#9ab0c6';x.beginPath();x.moveTo(25,165);x.lineTo(540,165);x.stroke();x.strokeStyle='#147b98';x.lineWidth=3;x.beginPath();for(let i=0;i<=100;i++){let q=t*i/100,xx=25+(q*v*Math.cos(a))*8,yy=165-(v*Math.sin(a)*q-.5*g*q*q)*5.2;if(i===0)x.moveTo(xx,yy);else x.lineTo(xx,yy)}x.stroke();$('presult').textContent=`Ideal flight time: ${t.toFixed(2)} s · Maximum height: ${H.toFixed(1)} m · Range: ${R.toFixed(1)} m`;}
+function drawVectors(){let a=+$('va').value,b=+$('vb').value;$('vav').textContent=a;$('vbv').textContent=b;let c=$('vc'),x=c.getContext('2d');x.clearRect(0,0,560,190);let ox=65,oy=155,s=30;x.strokeStyle='#2459a6';x.lineWidth=4;x.beginPath();x.moveTo(ox,oy);x.lineTo(ox+a*s,oy);x.stroke();x.strokeStyle='#d18a12';x.beginPath();x.moveTo(ox+a*s,oy);x.lineTo(ox+a*s,oy-b*s);x.stroke();x.strokeStyle='#168a78';x.beginPath();x.moveTo(ox,oy);x.lineTo(ox+a*s,oy-b*s);x.stroke();x.fillStyle='#17243a';x.fillText('A',ox+a*s/2,oy+15);x.fillText('B',ox+a*s+8,oy-b*s/2);x.fillText('R',ox+a*s/2+5,oy-b*s/2-8);let r=Math.hypot(a,b),ang=Math.atan2(b,a)*180/Math.PI;$('vresult').textContent=`Resultant = ${r.toFixed(2)} units at ${ang.toFixed(1)}° north of east.`;}
+function energy(){let h=+$('eh').value,m=+$('em').value;$('ehv').textContent=h;$('emv').textContent=m;$('eresult').textContent=`Potential energy at this height: ${(m*9.8*h).toFixed(0)} J · Ideal speed at bottom: ${Math.sqrt(2*9.8*h).toFixed(2)} m/s`;}
+function hydro(){let q=+$('hq').value/1000,h=+$('hh').value;$('hqv').textContent=$('hq').value;$('hhv').textContent=h;$('hresult').textContent=`Theoretical hydraulic power: ${(1000*9.81*q*h).toFixed(1)} W`;}
+function shm(){let f=+$('sf').value/10;$('sfv').textContent=f.toFixed(1);$('sresult').textContent=`Time period: ${(1/f).toFixed(2)} s · Frequency: ${f.toFixed(1)} cycles per second`;let c=$('sc'),x=c.getContext('2d');x.clearRect(0,0,560,190);x.strokeStyle='#147b98';x.lineWidth=3;x.beginPath();for(let i=0;i<=200;i++){let xx=10+i*2.65,yy=95-60*Math.cos(i/200*4*Math.PI);if(!i)x.moveTo(xx,yy);else x.lineTo(xx,yy)}x.stroke();}
+function wind(){let v=+$('ws').value;$('wsV').textContent=v;$('wresult').textContent=`Relative wind-power index: ${(v**3).toLocaleString()} (proportional units)`;}
+['ps','pa'].forEach(id=>$(id).addEventListener('input',drawProjectile));['va','vb'].forEach(id=>$(id).addEventListener('input',drawVectors));['eh','em'].forEach(id=>$(id).addEventListener('input',energy));['hq','hh'].forEach(id=>$(id).addEventListener('input',hydro));$('sf').addEventListener('input',shm);$('ws').addEventListener('input',wind);drawProjectile();drawVectors();energy();hydro();shm();wind();
+</script>
+</body></html>
